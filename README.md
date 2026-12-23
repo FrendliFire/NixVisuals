@@ -7,11 +7,13 @@ Features
 Visuals
 
 Box ESP for visible entities: box shapes, fill, gradient, pulse
-China Hat, Jump Circle, Trails, Orbs
+China Hat, Jump Circle, Trails, Orbs, Aspect Ratio, Free Look, Trajectories,
+Item Physics & NameTags, Cooldowns & Pearl Timer, Custom Hand / Viewmodel
 Block Chams: a translucent block overlay that glides between blocks
 
 Combat effects
 
+No Hurt Cam
 Target HUD with health and equipment
 Target ESP: Ghosts and Rhombus modes
 Glowing star particles on hit and on kill
